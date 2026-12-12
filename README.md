@@ -83,3 +83,17 @@ Machine Learning Project – Breast Cancer Prediction
 ## Disclaimer
 
 This project is developed for educational purposes only. It is not intended for medical diagnosis or clinical decision-making.
+
+## Project Screenshots
+
+### 1. Diagnosis Distribution
+![Diagnosis Distribution](screenshot/diagnosis_distribution.png)
+
+### 2. Correlation Heatmap
+![Correlation Heatmap](screenshot/correlation_heatmap.png)
+
+### 3. Model Performance Comparison
+![Model Comparison](screenshot/model_comparison.png)
+
+### 4. Confusion Matrix
+![Confusion Matrix](screenshot/confusion_matrix.png)
